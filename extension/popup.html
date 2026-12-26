@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Films — suivi de lecture</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>Suivi de lecture</h1>
+    <label class="switch"><input type="checkbox" id="enabled"><span aria-hidden="true"></span><span class="sr">Suivi actif</span></label>
+  </header>
+  <p class="server" id="server">Connexion à Films…</p>
+  <section class="panel page" id="page" hidden>
+    <p class="label">Cet onglet</p>
+    <p id="page-text"></p>
+  </section>
+  <section class="panel last" id="last" hidden>
+    <p class="label">Dernière lecture</p>
+    <p class="title" id="last-title"></p>
+    <p class="meta" id="last-meta"></p>
+    <div class="bar"><span id="last-bar"></span></div>
+  </section>
+  <p class="error" id="error" hidden></p>
+  <footer>
+    <label class="port">Port <input type="number" id="port" min="1" max="65535" inputmode="numeric"></label>
+    <a href="#" id="open">Ouvrir Films</a>
+  </footer>
+  <p class="note">Rien ne quitte ta machine : titre, épisode et position vont à l’appli Films en local.</p>
+  <script src="diagnose.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+FILMS
+Où regarder un film ou une série : tes abonnements, le replay, la télé et le cinéma au même endroit.
+Gratuit, sans compte Films, sans publicité. Tout reste sur ton ordinateur.
+
+
+INSTALLER (une seule fois, environ 5 minutes)
+
+1. Décompresse ce fichier et range le dossier « Films » où tu veux (par exemple dans Documents).
+
+2. Installe Node.js, le moteur gratuit qui fait tourner l'appli : https://nodejs.org/fr/download
+   Prends la version « LTS ».
+
+3. Lance Films :
+   - Mac : double-clic sur « Films.command »
+   - Windows : double-clic sur « Films.bat »
+
+   Au premier lancement, ton ordinateur affiche un avertissement, car l'appli n'est pas signée
+   (la signature est payante). N'accepte que si ce fichier vient bien de la personne qui te l'a envoyé.
+   - Mac : ferme le message, ouvre Réglages Système > Confidentialité et sécurité, descends,
+     puis clique « Ouvrir quand même » à côté de « Films.command ».
+   - Windows : « Informations complémentaires », puis « Exécuter quand même ».
+
+4. Le navigateur s'ouvre. Suis les étapes à l'écran pour créer ta clé TMDB gratuite et colle-la.
+   Ne partage pas ta clé : chacun a la sienne.
+
+5. Dans les réglages de Films, coche tes abonnements. C'est prêt.
+
+
+AU QUOTIDIEN
+
+- Double-clic sur le même fichier. Garde la petite fenêtre noire ouverte : la fermer arrête Films.
+- Dans Chrome, l'icône d'installation à droite de l'adresse met Films dans tes applications.
+  Il faut quand même que Films soit lancé.
+
+
+SUIVI DE LECTURE (facultatif, Chrome)
+
+L'extension note ce que tu regardes sur Netflix, Canal+, etc., et l'envoie seulement à Films, sur ton ordinateur.
+1. Ouvre chrome://extensions et active « Mode développeur » en haut à droite.
+2. « Charger l'extension non empaquetée », puis choisis le dossier « extension ».
+
+
+METTRE À JOUR
+
+Remplace l'ancien dossier « Films » par le nouveau. Ta liste, tes notes et ta clé sont rangées ailleurs et restent :
+- Mac : dossier personnel > Bibliothèque > Application Support > Films
+- Windows : tape %APPDATA%\Films dans la barre d'adresse de l'explorateur
+Pour tout effacer, supprime ce dossier et celui de l'appli.
+
+
+Données : TMDB, JustWatch, Allociné, XML TV Fr. Usage personnel. Films n'est ni approuvé ni certifié par TMDB.
